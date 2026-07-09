@@ -1,0 +1,51 @@
+MIT License
+
+Copyright (c) 2024 ECG Monitor Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+DISCLAIMER FOR MEDICAL APPLICATIONS:
+
+This software is provided for educational and informational purposes only.
+It is NOT a medical device and should NOT be used for medical diagnosis,
+treatment, or decision-making without professional medical guidance.
+
+The Polar H10 sensor may have medical certifications (FDA, CE Mark), but
+this software application has not been certified for medical use.
+
+Always consult a qualified healthcare professional for any medical concerns.
+Do not rely solely on this application for health decisions.
+
+---
+
+ИСПОЛЬЗОВАНИЕ В МЕДИЦИНСКИХ ЦЕЛЯХ:
+
+Это программное обеспечение предоставляется только в образовательных и
+информационных целях. Это НЕ является медицинским устройством и НЕ должно
+использоваться для медицинской диагностики, лечения или принятия решений
+без профессиональной медицинской консультации.
+
+Датчик Polar H10 может иметь медицинские сертификаты (FDA, CE Mark), но
+это приложение НЕ сертифицировано для медицинского использования.
+
+Всегда консультируйтесь с квалифицированным медицинским работником по
+поводу любых проблем со здоровьем. Не полагайтесь исключительно на это
+приложение при принятии решений о здоровье.
